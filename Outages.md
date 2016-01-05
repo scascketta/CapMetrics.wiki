@@ -5,3 +5,8 @@
 The URL for CapMetro's vehicle positions feed changed for an unknown reason.
 
 New URL is https://data.texas.gov/download/eiei-9rpf/application/octet-stream.
+
+
+### 1/5/2016 - Tue, 5 Jan 2016 07:21:29 -06:00 to Tue, 5 Jan 2016 08:31:33 -06:00.
+
+CapMetro's GTFS-RT vehicle position service was returning malformed protocol buffer responses.
