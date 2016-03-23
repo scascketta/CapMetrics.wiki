@@ -14,3 +14,7 @@ CapMetro's GTFS-RT vehicle position service was returning malformed protocol buf
 ### 3/6/2016 - Sun, 6 Mar 2016
 
 CapMetro's GTFS-RT vehicle position service was returning empty protobuf responses.
+
+### 3/19/2016 - 3/22/2016
+
+The capmetricsd server has a non-root network-attached disk which ran out of space. I extended the monitoring and alerts to the disk to avoid this in the future.
