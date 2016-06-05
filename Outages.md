@@ -18,3 +18,7 @@ CapMetro's GTFS-RT vehicle position service was returning empty protobuf respons
 ### 3/19/2016 - 3/22/2016
 
 The capmetricsd server has a non-root network-attached disk which ran out of space. I extended the monitoring and alerts to the disk to avoid this in the future.
+
+### 6/4/2016 - Ongoing
+
+CapMetro's GTFS-RT vehicle position service is responding with 404s.
